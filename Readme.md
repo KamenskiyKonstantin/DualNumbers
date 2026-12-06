@@ -22,6 +22,7 @@ FOR VISUALIZATION ONLY:
 - numpy
 - latex renderer (such that pdflatex works)
 - pdftocairo package
+
 Usage:
 To compute a value of a function or expression - set up the expression starting with 
 ```
