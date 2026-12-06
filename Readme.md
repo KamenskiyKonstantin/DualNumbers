@@ -1,6 +1,8 @@
-This is a dual numbers arithmetic and visualization in python
+This is a dual numbers arithmetic (forward automatic differentiation) implementation and visualization in python
 
 Authors: Jerry Huang, Konstantin Kamenskii
+
+Demo video and a pdf explaining the approach to automatic differentiation are provided
 
 Overview:
 The package implements a class Dual that is initialized with two parts - real and infinitesimal.
