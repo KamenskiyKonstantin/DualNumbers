@@ -30,12 +30,15 @@ Dual.CONSTANT(value)
 Dual.VARIABLE(value)
 ```
 as shown in the Examples.py
+
 To visualize step by step evaluation of a function, input your expression (as Expr composition) in InputExpr.py by replacing the expression in place, and editing the point at which to evaluate. 
 Then run Visualization.py, and press enter, space or right arrow to step evaluation one layer further
+
 Settings:
 In the settings.py file you can specify:
 - how many decimal places you want your answers to (they will not exceed floating point precision, and a precision too large will throw an error)
 - Visualization background color
 - Visualization accent color (for next step evaluation highlights)
+  
 Acknowledgements on AI Usage: 
 - Visual rendering of LaTeX expressions into a matplotlib image was created by a generative AI model
